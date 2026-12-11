@@ -1,3 +1,3 @@
 CREATE DATABASE eats;
 
-USE eats
+USE eats;
