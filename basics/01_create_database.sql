@@ -1,1 +1,3 @@
+CREATE DATABASE eats;
 
+USE eats
