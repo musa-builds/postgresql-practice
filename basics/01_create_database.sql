@@ -1,3 +1,1 @@
 CREATE DATABASE IF NOT EXISTS eats;
-
-USE eats;
